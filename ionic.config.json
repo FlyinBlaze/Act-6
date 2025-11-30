@@ -1,0 +1,7 @@
+{
+  "name": "Act-6",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
